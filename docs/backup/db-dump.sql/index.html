@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>db-dump.sql — Полка</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      background: #0f1a16;
+      color: #cfdcd6;
+      font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      -webkit-font-smoothing: antialiased;
+    }
+    ::selection { background: #2d5a48; color: #fff; }
+    .raw-page {
+      width: calc(100% - 32px);
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 0 50px;
+      font-family: inherit;
+      color: #cfdcd6;
+    }
+    .raw-top {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 14px;
+      color: #9fb5ab;
+      font-size: 12.5px;
+    }
+    .raw-top svg { width: 16px; height: 16px; color: #ff8f73; flex: none; }
+    .raw-top em { margin-left: auto; color: #7e968c; font-style: normal; font-size: 11.5px; }
+    .raw-file {
+      margin: 0;
+      padding: 22px;
+      overflow-x: auto;
+      background: #0a130f;
+      border: 1px solid #22382f;
+      border-radius: 16px;
+      color: #d6e4dd;
+      font-family: inherit;
+      font-size: 13px;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .6);
+    }
+    .raw-back { margin-top: 16px; font-size: 12.5px; }
+    .raw-back a { color: #ff9d84; text-decoration: none; }
+    .raw-back a:hover { text-decoration: underline; }
+    @media (max-width: 760px) {
+      .raw-page { width: calc(100% - 24px); padding: 24px 0 36px; }
+      .raw-file { padding: 16px; font-size: 12px; border-radius: 14px; }
+      .raw-top em { margin-left: 0; flex-basis: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <main class="raw-page">
+    <div class="raw-top">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/></svg>
+      <span>/backup/db-dump.sql</span>
+      <em>plain text · 200 OK</em>
+    </div>
+<pre class="raw-file">-- Polka storefront database dump
+-- generated: 2026-12-24 03:17:02 UTC
+-- engine: MySQL 8.0 / InnoDB
+
+SET NAMES utf8mb4;
+
+CREATE TABLE `users` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `email` varchar(190) NOT NULL,
+  `name` varchar(120) NOT NULL,
+  `role` varchar(32) NOT NULL DEFAULT 'user',
+  `created_at` datetime NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `users_email_unique` (`email`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE `products` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `sku` varchar(32) NOT NULL,
+  `title` varchar(190) NOT NULL,
+  `price` int NOT NULL,
+  `published` tinyint(1) NOT NULL DEFAULT 0,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE `orders` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `user_id` int NOT NULL,
+  `items_total` int NOT NULL,
+  `delivery_total` int NOT NULL,
+  `status` varchar(32) NOT NULL DEFAULT 'new',
+  `manager_note` text,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE `admin_notes` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `title` varchar(190) NOT NULL,
+  `body` text NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+INSERT INTO `admin_notes` (`id`, `title`, `body`) VALUES
+(1, 'Бэкап перед релизом 2.14.7', 'Не забыть удалить дамп из публичной директории /backup/. Служебный флаг: FLAG{shop_backup_leak}'),
+(2, 'Промокоды декабря', 'POLKA10 — 10% на первый заказ, WINTER — бесплатная доставка.');
+
+-- dump ends
+</pre>
+    <div class="raw-back"><a href="/shop-cyberpolygon/">← Вернуться в магазин</a></div>
+  </main>
+</body>
+</html>
