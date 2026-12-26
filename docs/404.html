@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Полка — загрузка…</title>
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: grid; place-items: center; background: #f6f2ea; color: #1f2a24;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    .loader { text-align: center; }
+    .logo { font-size: 34px; font-weight: 800; letter-spacing: -1.5px; }
+    .logo span { color: #ff5c35; }
+    p { margin: 10px 0 0; color: #78716c; font-size: 14px; }
+    a { color: #ff5c35; }
+  </style>
+</head>
+<body>
+  <div class="loader">
+    <div class="logo">полка<span>.</span></div>
+    <p>Открываем страницу… <a href="/shop-cyberpolygon/">На главную</a></p>
+  </div>
+  <script>
+    (function () {
+      var path = location.pathname;
+      var marker = '/shop-cyberpolygon/';
+      var idx = path.indexOf(marker);
+      var base = idx !== -1 ? path.slice(0, idx + marker.length) : '/';
+      var target = path.slice(base.length) + location.search + location.hash;
+      location.replace(base + '?__spa=' + encodeURIComponent(target));
+    })();
+  </script>
+</body>
+</html>

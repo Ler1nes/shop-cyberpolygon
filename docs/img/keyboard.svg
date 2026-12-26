@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <circle cx="200" cy="200" r="138" fill="#fff" opacity=".4"/>
+  <ellipse cx="200" cy="326" rx="152" ry="20" fill="#1f2a24" opacity=".12"/>
+  <g transform="rotate(-7 200 200)">
+    <rect x="46" y="118" width="308" height="164" rx="28" fill="#2c3a34"/>
+    <rect x="58" y="130" width="284" height="140" rx="20" fill="#3a4a43"/>
+    <g fill="#f6efe3">
+      <rect x="74" y="144" width="30" height="26" rx="6"/><rect x="110" y="144" width="30" height="26" rx="6"/><rect x="146" y="144" width="30" height="26" rx="6"/><rect x="182" y="144" width="30" height="26" rx="6"/><rect x="218" y="144" width="30" height="26" rx="6"/><rect x="254" y="144" width="30" height="26" rx="6"/><rect x="290" y="144" width="34" height="26" rx="6" fill="#ff5c35"/>
+      <rect x="74" y="176" width="34" height="26" rx="6" fill="#f4b942"/><rect x="114" y="176" width="30" height="26" rx="6"/><rect x="150" y="176" width="30" height="26" rx="6"/><rect x="186" y="176" width="30" height="26" rx="6"/><rect x="222" y="176" width="30" height="26" rx="6"/><rect x="258" y="176" width="30" height="26" rx="6"/><rect x="294" y="176" width="30" height="26" rx="6" fill="#ff5c35"/>
+      <rect x="74" y="208" width="38" height="26" rx="6"/><rect x="118" y="208" width="30" height="26" rx="6"/><rect x="154" y="208" width="30" height="26" rx="6"/><rect x="190" y="208" width="30" height="26" rx="6"/><rect x="226" y="208" width="30" height="26" rx="6"/><rect x="262" y="208" width="30" height="26" rx="6"/><rect x="298" y="208" width="26" height="26" rx="6" fill="#f4b942"/>
+      <rect x="92" y="240" width="52" height="22" rx="6" opacity=".85"/><rect x="160" y="240" width="182" height="22" rx="6" opacity=".85"/>
+    </g>
+    <rect x="74" y="144" width="30" height="26" rx="6" fill="#ff5c35" opacity=".0"/>
+    <path d="M52 138c30 18 64 28 110 28" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".12"/>
+  </g>
+  <path d="M330 86l8 20 20 8-20 8-8 20-8-20-20-8 20-8 8-20z" fill="#f4b942"/>
+</svg>

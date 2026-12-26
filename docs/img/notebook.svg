@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <circle cx="200" cy="200" r="138" fill="#fff" opacity=".4"/>
+  <ellipse cx="200" cy="342" rx="118" ry="15" fill="#1f2a24" opacity=".13"/>
+  <g transform="rotate(-8 200 200)">
+    <rect x="112" y="76" width="176" height="248" rx="20" fill="#1f2a24"/>
+    <rect x="132" y="76" width="156" height="248" rx="14" fill="#ff5c35"/>
+    <rect x="132" y="76" width="26" height="248" rx="10" fill="#e04621"/>
+    <rect x="182" y="106" width="86" height="64" rx="12" fill="#fff7ea"/>
+    <text x="200" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#1f2a24" text-anchor="middle">2027</text>
+    <text x="200" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" fill="#78716c" text-anchor="middle" letter-spacing="2">PLANNER</text>
+    <path d="M270 76v180l-12-16-12 16V76" fill="#f4b942"/>
+    <rect x="178" y="200" width="76" height="8" rx="4" fill="#fff7ea" opacity=".5"/>
+    <rect x="178" y="220" width="52" height="8" rx="4" fill="#fff7ea" opacity=".3"/>
+    <rect x="178" y="240" width="66" height="8" rx="4" fill="#fff7ea" opacity=".3"/>
+  </g>
+  <path d="M310 104l6 15 15 6-15 6-6 15-6-15-15-6 15-6 6-15z" fill="#f4b942"/>
+</svg>
